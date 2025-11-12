@@ -1,0 +1,87 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #121212; 
+    color: #e0e0e0;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #a0a0a0; 
+    margin-bottom: 2rem;
+    min-height: 4.5rem; 
+}
+
+.btn-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    width: 90%;
+    max-width: 450px;
+    margin: 1rem auto;
+}
+
+.btn {
+    aspect-ratio: 1 / 1; 
+    border: none;
+    border-radius: 30px; 
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
+    filter: brightness(1.1);
+}
+
+.btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+
+
+.red    { background-color: #F25022; } 
+.green  { background-color: #7FBA00; } 
+.purple { background-color: #00A4EF; } 
+.yellow { background-color: #FFB900; } 
+
+.gameFlash,
+.userFlash {
+    transform: scale(1.05); 
+    filter: brightness(1.5); 
+}
+
+
+
+.red.gameFlash, .red.userFlash      { box-shadow: 0 0 35px #F25022; }
+.green.gameFlash, .green.userFlash  { box-shadow: 0 0 35px #7FBA00; }
+.purple.gameFlash, .purple.userFlash { box-shadow: 0 0 35px #00A4EF; }
+.yellow.gameFlash, .yellow.userFlash { box-shadow: 0 0 35px #FFB900; }
+
+@media (max-width: 600px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 1.2rem; min-height: 3.6rem; }
+    .btn-container { gap: 15px; }
+    .btn { border-radius: 20px; }
+    .btn:hover { transform: translateY(0); } 
+}
