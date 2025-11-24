@@ -2,7 +2,7 @@
 
 A fun **memory-based game** built using **HTML, CSS, and JavaScript**.  
 It has 4 blinking buttons — you have to remember and repeat the correct order.  
-Each correct round increases your **score**!
+Each correct round increases your **score** !!
 
 ---
 
